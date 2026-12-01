@@ -56,6 +56,7 @@ No personally identifiable information is present; the data consists of aggregat
 │ ├── CIND 820 Data Profiling.html
 │ ├── Data Analysis compiled code.html # Compiled notebook
 │ └── Wickens_Julia_InitialResults.pdf # Initial Results Report
+│ └── Wickens_Julia_FinalReport.pdf #Final Report
 └── README.md
 
 
@@ -63,7 +64,15 @@ No personally identifiable information is present; the data consists of aggregat
 
 1. Open the notebook in Google Colab.
 2. Upload `data/transit_dwell_pivoted.csv` to the Colab session (folder icon on the left).
-3. Install the requirements if needed: `pip install pandas matplotlib`.
+3. Install the requirements if needed:
+   
+fg-data-profiling
+pandas
+numpy
+matplotlib
+os
+time
+
 4. Choose Runtime → Run all.
 
 ## Code Structure
@@ -73,7 +82,6 @@ The analysis uses functions defined in the notebook for the benchmark, deviation
 ## Links
 
 - Video: (https://drive.google.com/file/d/1laoaENrl_OhaEbIyDal6_H_oVGSMaHxL/view?usp=sharing)
-- Initial Results Report (PDF): see `reports/`
 
 ## EDA Report
 
